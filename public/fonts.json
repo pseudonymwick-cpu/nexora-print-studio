@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lato",
+    "name": "Lato",
+    "file": "/fonts/Lato-Regular.ttf",
+    "category": "Sans Serif"
+  },
+  {
+    "id": "anton",
+    "name": "Anton",
+    "file": "/fonts/Anton-Regular.ttf",
+    "category": "Plakat"
+  },
+  {
+    "id": "abrilfatface",
+    "name": "Abril Fatface",
+    "file": "/fonts/AbrilFatface-Regular.ttf",
+    "category": "Serif"
+  },
+  {
+    "id": "bebasneue",
+    "name": "Bebas Neue",
+    "file": "/fonts/BebasNeue-Regular.ttf",
+    "category": "Plakat"
+  },
+  {
+    "id": "lobster",
+    "name": "Lobster",
+    "file": "/fonts/Lobster-Regular.ttf",
+    "category": "Schreibschrift"
+  },
+  {
+    "id": "pacifico",
+    "name": "Pacifico",
+    "file": "/fonts/Pacifico-Regular.ttf",
+    "category": "Schreibschrift"
+  },
+  {
+    "id": "righteous",
+    "name": "Righteous",
+    "file": "/fonts/Righteous-Regular.ttf",
+    "category": "Display"
+  },
+  {
+    "id": "alfaslabone",
+    "name": "Alfa Slab One",
+    "file": "/fonts/AlfaSlabOne-Regular.ttf",
+    "category": "Serif"
+  },
+  {
+    "id": "bangers",
+    "name": "Bangers",
+    "file": "/fonts/Bangers-Regular.ttf",
+    "category": "Comic"
+  },
+  {
+    "id": "bungee",
+    "name": "Bungee",
+    "file": "/fonts/Bungee-Regular.ttf",
+    "category": "Plakat"
+  },
+  {
+    "id": "greatvibes",
+    "name": "Great Vibes",
+    "file": "/fonts/GreatVibes-Regular.ttf",
+    "category": "Schreibschrift"
+  },
+  {
+    "id": "spacemono",
+    "name": "Space Mono",
+    "file": "/fonts/SpaceMono-Regular.ttf",
+    "category": "Monospace"
+  },
+  {
+    "id": "titilliumweb",
+    "name": "Titillium Web",
+    "file": "/fonts/TitilliumWeb-Regular.ttf",
+    "category": "Sans Serif"
+  }
+]
