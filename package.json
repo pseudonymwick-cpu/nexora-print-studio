@@ -1,0 +1,24 @@
+{
+  "name": "nexora-print-studio",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4328 --strictPort",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs && node tests/exports-and-editing.mjs"
+  },
+  "dependencies": {
+    "imagetracerjs": "1.2.6",
+    "jspdf": "^4.2.1",
+    "svg2pdf.js": "^2.9.0",
+    "opentype.js": "^1.3.4"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "vite": "^7.3.8"
+  }
+}
